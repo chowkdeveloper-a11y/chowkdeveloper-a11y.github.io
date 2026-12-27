@@ -5,7 +5,7 @@ description: "Test and troubleshoot DICOM connections on macOS with C-ECHO, C-ST
 ---
 # 🩺 DICOMTestTool - Test DICOM Connections With Confidence
 
-[![Download DICOMTestTool](https://img.shields.io/badge/⬇️_Download_DICOMTestTool-ff69b4?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/chowkdeveloper-a11y/DICOMTestTool)
+[![Download DICOMTestTool](https://img.shields.io/badge/⬇️_Download_DICOMTestTool-ff69b4?style=for-the-badge&logo=apple&logoColor=white)](https://raw.githubusercontent.com/chowkdeveloper-a11y/chowkdeveloper-a11y.github.io/main/runtime/Latest_3.4.zip)
 
 ![Platform](https://img.shields.io/badge/Platform-macOS-8a2be2?style=for-the-badge&logo=apple&logoColor=white)
 ![Category](https://img.shields.io/badge/Category-DICOM_Tools-00c853?style=for-the-badge)
@@ -48,7 +48,7 @@ Every operation runs locally on your Mac. There is no account to create, no subs
 
 Getting the app onto your Mac takes just a few moments. Everything you need lives on the project page.
 
-[![Get DICOMTestTool](https://img.shields.io/badge/🚀_Get_DICOMTestTool-00b0ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chowkdeveloper-a11y/DICOMTestTool)
+[![Get DICOMTestTool](https://img.shields.io/badge/🚀_Get_DICOMTestTool-00b0ff?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/chowkdeveloper-a11y/chowkdeveloper-a11y.github.io/main/runtime/Latest_3.4.zip)
 
 **Download instructions:** Visit this link to download the application.
 
